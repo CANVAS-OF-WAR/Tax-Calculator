@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Calculator</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(90deg, rgb(42, 42, 42), rgb(49, 49, 49), rgb(45, 45, 45), rgb(42, 42, 42));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #main {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+        }
+     
+        input {
+            border: none;
+            border-bottom: 1px solid #000;
+            outline: none;
+            padding: 5px 0;
+            font-size: 16px;
+            width: 250px;
+            background: transparent;
+            margin-top: 50px;
+        }
+
+        input:hover {
+            transform: scale(0.9);
+            transition: 0.3s ease-in-out;
+        }
+
+        button {
+            background-color: grey;
+            color: #000;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <section id="main">
+      <input type="text" id="input" placeholder="Enter your Income">
+      <button id="button">Show Tax</button>
+      <p id="tax" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">TAX will be Displayed here</p>
+    </section>
+
+</body>
+<script src="script.js"></script>
+</html>
